@@ -1,0 +1,39 @@
+#vid{
+    height: 510px;
+    border: 10px,solid,rgb(183, 86, 86);
+    
+}
+h1{
+    /* display:inline; */
+    background-color: rgb(161, 187, 232);
+    border: 4px,red, solid;
+    text-align: center;
+    margin: 10px;
+    padding:7px;
+}
+h2{
+    
+    color: blue;
+    /* border: 4px,red, solid; */
+    text-align: center;
+    margin: 10px;
+    padding:7px;
+}
+
+#yt1,#yt2{
+    height: 510px;
+    border: 10px,solid,rgb(183, 86, 86);
+}
+
+h3{
+    margin-left: 19px;
+}
+
+body {
+    background: linear-gradient(to right, #ff7e5f, #feb47b); /* gradient */
+  }
+  
+  
+  body {
+    background-color: lightblue;  /* you can use any color name, hex, or rgb */
+  }

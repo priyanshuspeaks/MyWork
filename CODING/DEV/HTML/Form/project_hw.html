@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <h1>Job Application: Senior Web Developer</h1>
+    <p>Thank you for your interest in joining our team. Please fill out the application below.</p>
+
+    <hr>
+
+    <form>
+        <h2>Personal Information</h2>
+        <label for="name">Full Name:</label>
+        <br>
+        <input type="text" name="Fname" id="name">
+
+        <br><br>
+
+        <label for="mail">Email:</label>
+        <br>
+        <input type="mail" name="email" id="mail">
+        
+        <br><br>
+
+        <label for="phno">Phone:</label>
+        <br>
+        <input type="number" name="Phone No." id="phno">
+
+        <br><br>
+
+        <label for="url">LinkedIn Profile URL:</label>
+        <br>
+        <input type="url" name="LinkedIn URL" id="url" placeholder="https:??linkedin.com/in/you">
+
+        <br><br>
+
+        <hr>
+
+        <h2>Professional Experience</h2>
+
+        <label for="file">Upload Your Resume (PDF or DOCX):</label>
+        <br>
+        <input type="file" name="file" id="file">
+
+        <br><br>
+
+        <label for="letter">Cover Letter:</label>
+        <br>
+        <textarea name="ReasonForJoining" id="latter" rows="10" cols="30" placeholder="Tell us why you're a great fit for this role..." ></textarea>
+
+        <br><br>
+
+        <label for="exp">Year of Professional Experience :</label>
+        <br>
+        <input type="number" name="YrExperience" id="exp">
+
+        <br><br>
+
+        <hr>
+
+        <h2>Skills & Availability</h2>
+
+        <label>Primary Skillset (Choose One):</label>
+        <br>
+
+        <input type="radio" name="Skillset" id="fd" value="Frontend Development">
+        <label for="fd">Frontend Development</label>
+
+        <br>
+
+        <input type="radio" name="Skillset" id="bd" value="Backend Development">
+        <label for="bd">Backend Development</label>
+
+        <br>
+
+        <input type="radio" name="Skillset" id="fsd" value="Full-Stack Development">
+        <label for="fsd">Full-Stack Development</label>
+
+        <br><br>
+
+        <label>Additional Skills (Choose all that apply):</label>
+        <br>
+
+        <input type="checkbox" name="Additional Skills" id="react" value="React">
+        <label for="react">React</label>
+
+        <br>
+
+        <input type="checkbox" name="Additional Skills" id="node" value="Node.js">
+        <label for="node">Node.js</label>
+
+        <br>
+
+        <input type="checkbox" name="Additional Skills" id="dbm" value="Database Management">
+        <label for="dbm">Database Management</label>
+
+        <br>
+
+        <input type="checkbox" name="Additional Skills" id="cloud" value="Cloud/DevOps">
+        <label for="cloud">Cloud/DevOps</label>
+
+        <br><br>
+
+        <label for="choice1">Preferred Work Type:</label>
+        <br>
+        <select name="Preferred Work" id="choice1">
+            <option value="" disabled selected>Full-Time</option>
+            <option value="Full-Time">Full-Time</option>
+            <option value="Part-Time">Part-Time</option>
+            <option value="Remote">Remote</option>
+        </select>
+        
+        <br><br>
+
+        <hr>
+
+        <h2>Final Confirmaqtion</h2>
+
+        <input type="checkbox" name="Accepted t&c" value="Accepted to work in this Country" id="accept">
+        <label for="accept">I am legally authorized to work in this country.</label>
+
+        <br><br>
+
+        <label for="hear">How did you hear about us?</label>
+        <br>
+        <input type="text" name="Hear about us" id="hear" placeholder="e.g., LinkedIn, company"> 
+
+        <br><br>
+
+        <button type="submit">Submit Application</button>
+        <button type="reset">Clear Form</button>
+        
+
+
+
+</body>
+</html>

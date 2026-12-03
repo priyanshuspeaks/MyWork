@@ -1,0 +1,33 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    background-color:black;
+}
+.container{
+    height: 400px;
+    width: 400px;
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    grid-template-columns: 1fr 2fr;
+    background-color:aqua;
+    padding: 10px;
+    gap: 10px;
+}
+.first{
+    background-color: red;
+
+}
+.second{
+    background-color: green;
+    
+}
+.third{
+    background-color: blue;
+    
+}
+.fourth{
+    background-color: rgb(236, 207, 102);
+    
+}

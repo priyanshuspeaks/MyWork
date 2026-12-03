@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body style="background-color:#f0eaea">
+    <form>
+        <h1>I am doing practice of Form Format in HTML</h1>
+    <p>Lets learn the format together : </p>
+
+    <hr>
+
+    <label for="nm">Your First Name <span style="color: red;">*</span>: </label>
+    <input type="text" id="nm" name="Name" placeholder="Priyanshu..?" required>
+
+    <br><br>
+
+    <label for="sr">Your Sir name <span style="color: red;">*</span>: </label>
+    <input type="text" id="sr" name="sir_name" placeholder="..Sah" required>
+
+    <br><br>
+
+    <label for="fnm">Your Father's Name: </label>
+    <input type="text" id="fnm" name="f_name" placeholder="Ghanshyam Sah" required>
+
+    <br><br>
+
+    <label for="id">Your Age:</label>
+    <input type="number" id="age" name="Age" placeholder="22">
+
+    <br><br>
+
+    <label>Your DOB: <input type="date" name="DOB" required></label>
+
+    <br><br>
+
+    <p>Select your gender: </p>
+
+    <label for="male">Male</label>
+    <input type="radio" id="male" name="gender" value="Male" >
+
+    <label for="female">Female</label>
+    <input type="radio" id="female" name="gender" value="Female" >
+
+    <label for="other">Other</label>
+    <input type="radio" id="other" name="gender" value="Other" >
+
+    <br><br>
+    
+    <label>Enter your email address for creating digital profile: <input type="email" name="email" placeholder="priyanshu@gmail.com.."></label>
+
+    <br><br>
+
+    <label>Enter Password to access your digital profile: <input type="password" name="password" placeholder="xyz@34#sjbdxjh"></label>
+    <br><br>
+
+    <label for="ovd">Upload a government approved Officially Valid Documents (for identity verification):  </label>
+    <br>
+    <input type="file" name="OVDs" id="ovd" >
+
+    <br><br><br>
+
+    <label for="address">Enter address from where you belong: </label>
+    <br><br>
+    <textarea name="address" id="address" placeholder="Building No., Street Address, city, state, zip code" rows="10" cols="30"></textarea>
+
+    <br><br>
+
+    <p>Select subjects you opted in Class 12th:</p>
+
+    <label><input type="checkbox" name="subjects" value="Physics"> Physics</label><br>
+
+    <label><input type="checkbox" name="subjects" value="Chemistry"> Chemistry</label><br>
+
+    <label><input type="checkbox" name="subjects" value="Mathematics"> Mathematics</label><br>
+
+    <label><input type="checkbox" name="subjects" value="Biology"> Biology</label><br>
+
+    <label><input type="checkbox" name="subjects" value="English"> English</label><br>
+
+    <label><input type="checkbox" name="subjects" value="CS/IP"> CS/IP</label><br>
+
+    <label><input type="checkbox" name="subjects" value="Physical Education"> Physical Education</label><br>
+
+    <label><input type="checkbox" name="subjects" value="Economics"> Economics</label><br>
+
+    <label><input type="checkbox" name="subjects" value="Psychology"> Psychology</label><br>
+
+    <label><input type="checkbox" name="subjects" value="Home Science"> Home Science</label><br>
+
+    <label>Other: <input type="text" name="other_subject" placeholder="Enter your subject"></label><br>
+
+    <br><br>
+
+    <label>Enter which Branch you want to prefer? : </label>
+    <br>
+    <select name="branch" required>
+        <option value="" disabled selected>--Choose a branch--</option>
+        <option value="CSE">CSE</option>
+        <option value="AI">AI</option>
+        <option value="ECE">ECE</option>
+        <option value="EEE">EEE</option>
+        <option value="IT/IOT">IT/IOT</option>
+        <option value="Mechanical">Mechanical</option>
+        <option value="Civil">Civil</option>
+    </select>
+
+    <br><br><br>
+    
+    <button type="submit">Submit</button>
+    <br><br>
+    <button type="reset">Reset Form</button>
+    </form>
+
+    <p>&copy; 2025 MyWebsite. All rights reserved.</p>
+</body>
+</html>

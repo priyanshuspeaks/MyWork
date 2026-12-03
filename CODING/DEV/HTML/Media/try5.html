@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Music & Video Page</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background: radial-gradient(circle at 70% 20%, rgba(128,0,255,0.4), transparent 50%),
+                  radial-gradient(circle at 20% 80%, rgba(255,0,255,0.3), transparent 50%),
+                  #0a0a0f;
+      color: #e0e0e0; /* default text */
+      text-align: center;
+    }
+
+    h1, h2, h3, h4 {
+      color: #a259ff; /* neon violet */
+      text-shadow: 0 0 12px rgba(162, 89, 255, 0.9);
+    }
+
+    h3 {
+      color: #00eaff; /* cyan accent for sub-headings */
+      text-shadow: 0 0 10px rgba(0, 234, 255, 0.7);
+    }
+
+    audio, video, iframe {
+      margin-top: 15px;
+      border-radius: 12px;
+      box-shadow: 0 0 25px rgba(128, 0, 255, 0.4),
+                  0 0 50px rgba(255, 0, 255, 0.2);
+    }
+
+    iframe {
+      border: none;
+    }
+
+    .container {
+      background: rgba(20, 20, 30, 0.9);
+      padding: 30px;
+      margin: 30px auto;
+      max-width: 950px;
+      border-radius: 20px;
+      box-shadow: 0 0 40px rgba(128,0,255,0.3),
+                  0 0 80px rgba(255,0,255,0.2);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>This Web page is made for enjoying Songs and to watch YT Video</h1>
+    <h2>Chillex!</h2>
+
+    <h3>Bihari on Top 😎</h3>
+    <audio controls>
+      <source src="mymusic.mp3" type="audio/mpeg">
+      Your browser does not support the audio element.
+    </audio>
+
+    <h3>Sukkon infinite :)</h3>
+    <video controls height="500" width="900">
+      <source src="standing.mp4" type="video/mp4">
+      Your browser does not support the video element.
+    </video>
+
+    <h3>Youtube Time (Disclaimer‼️ - come with Popcorn🍿)</h3>
+    <iframe src="https://www.youtube.com/embed/ancv4uwNNoA"
+            height="400" width="900" allowfullscreen></iframe>
+
+    <h4>⭐️ Must Watch for Travellers :)</h4>
+    <iframe src="https://www.youtube.com/embed/qOenmGVtNdY"
+            height="400" width="900" allowfullscreen></iframe>
+  </div>
+</body>
+</html>

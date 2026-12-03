@@ -1,0 +1,174 @@
+Git is a version control to track the changes in the code (code history) 
+It converts the folder into repository or directory.
+Repository is a folder tracked by git.
+
+GitHub is an online platform where these git repository are hosted and share for common usecase.
+It is a hub to keep (store) git repo online, basically git repo host or uploaded to GitHub.
+GitHub helps to avoid git commands and make respository without running git commands.
+
+Git 4 commands:
+1. git init -> It initialize the respository which was not the repository back then. Basically it turns the folder into a repository which git can track.
+2. git add -> it stages the changes which are to be committed. Commit means snapshot of changes is taken here. 
+3. git commit -> it saves the staged changes into the repository. snapshot with a message describing it.💫A checkpoint (or permanent snapshot) in Git is taken by git commit.
+4. git push -> it pushes the committed changes to the remote repository
+
+
+=> git status : It is used to check the status of the changes made in the repository. Like which files are tracked/untracked , which files are modified and which files are staged.
+
+=> .git folder : It is a hidden folder which is created by git init command. It is the place where all the history of the repository is stored. It stores the delta (changes) and time in .git folder.
+
+=> git log : It is used to check the history of the commits. It shows the commits in reverse chronological order.
+=> git log --oneline : It is used to check the history of the commits in a single line.
+
+
+ ⭐️ git add (Staging Area): This command prepares your changes. It marks specific files to be included in the next commit (adding them to the "Staging Area" or "Index").
+    Think of this as gathering items and putting them into a box, ready to be sent. 
+
+ ⭐️ git commit (Checkpoint): This command actually seals the box and assigns a permanent ID (hash) to it. 
+    This command takes a "snapshot" (creating a "checkpoint" that you can return to at any time) of all the files you've added to the staging area and saves them permanently in the repository's history. 
+    It requires a message describing the changes you're saving. 
+    This is like sealing the box with a label describing what's inside.
+
+ ⭐️ git push (Upload): This command uploads all your local commits (saved snapshots) to the remote repository (like GitHub).
+    This makes your changes visible to others and saves them online.
+    This is like mailing the sealed box to its destination.
+
+
+💫 If you make any changes in the repository after committing, then you need to commit again to save the changes. Bcz it again goes to working directory.
+Changes => Add => Commit => Push
+
+⚡️ git add . : All files are staged in staging area in one go.
+⚡️ git add -u : It stages only tracked files (ignore untracked files).
+
+⚡️ git restore --staged <filename> : It unstages the file.
+
+.gitignore -> It is a file which is used to ignore the files which are not to be tracked by git. For example .vscode , .env , node_modules etc.
+It tells git "Do not touch these files, do not track them". 
+It is mostly used for local files which are not to be shared with others bcz either the file is heavy or we have any Security or Privacy details inside it
+
+⚡️ .gitkeep -> It is used to create an empty folder and track it in git. For example a folder named 'builds' or 'assets'. Without .gitkeep , git will not track empty folders.
+
+⚡️ Branching -> It is used to create a copy of the repository. It is used to create a new feature or bug fix without affecting the original repository.
+   ✨ Git main/master branch -> It is the main branch of the repository. 
+   We don't want to mess with the commit structure of main branch, if we failed to make what we want commit structure get messed up.
+   we make an independent copy of main branch and than we do new commits to that copied branch independently. We can merge it with main branch whenever we want.
+   if we failed to make what we wanted to , we can simply delete the copied branch and main branch will not be affected.
+
+   Branch in git is nothing more than a pointer to a commit.
+
+
+⚡️ git branch -> It is used to list all the branches in the repository.
+⚡️ git branch <branch-name> -> It is used to create a new branch.
+⚡️ git switch <branch-name> -> It is used to switch to a different branch.
+⚡️ git checkout <branch-name> -> It is used to switch to a different branch.
+⚡️ git merge <branch-name> -> It is used to merge a branch with the current branch.
+⚡️ git branch -d <branch-name> -> It is used to delete a branch.
+⚡️ git branch -m <branch-name> -> It is used to rename a branch.
+
+
+
+⭐️ Merge Conflicts -> It is a situation where two branches have conflicting changes and git cannot merge them automatically.
+   This happens when both branches have modified the same lines in the same file.
+
+
+⭐️ Stashing -> It is used to save the changes in the repository temporarily without committing them.
+  We don't want to save them as a checkpoint/commit bcz they are not completed yet.
+  And we also can't leave them as is (untracked) bcz we want to track them.
+  So we stash them to save them temporarily.
+
+  ✨ git stash -> saves the changes
+  ✨ git stash pop -> restores the changes
+  ✨ git stash list -> lists all the stashed changes
+  ✨ git stash drop -> deletes the stashed changes
+  ✨ git stash clear -> deletes all the stashed changes
+
+
+⭐️ BRANCHING BEST PRACTICES
+
+1.
+One feature = one branch
+Create a dedicated branch for each feature, bug fix, or improvement.
+
+2.
+Never develop directly on main
+Protect the main branch and keep it stable. All changes should go through pull requests.
+
+3.
+Delete merged branches
+Once a branch is merged, delete it to keep the repository clean.
+
+4.
+feature/ user-login
+Use meaningful branch names
+Use clear, descriptive names that indicate the purpose of the branch.
+
+5.
+Keep branches short-lived
+Merge your changes as soon as possible to reduce risk and conflicts.
+
+ 
+
+⭐️ Tags -> It is used to mark a specific commit as a release or milestone. 
+   
+   Types -> 
+   1. Annotated tag -> It is a tag which is created with a message describing the tag. 
+      It is mostly used for official releases and milestones.
+   2. Lightweight tag -> It is a tag which is not created with a message describing the tag. 
+      It is mostly used for temporary tags.
+
+    we tagged a commit just after committing a tag.
+
+    ⚡️ Creating Annotated Tag -> 
+
+    when you do a commit using message than want to associate a tag with a tag than:
+    ✨ git commit -a v1.0 -m "My release 1"   
+    => (here -a is used to stage and commit in one go. This v1.0 (version 1.0) is the name of the tag which is created. Message will be "My release 1")
+    Than wana see list of tag used than use :
+    ✨ git tag 
+    => it will show all the tags
+    
+    ⚡️ Creating Lightweight Tag ->
+
+    ✨ git tag v1.1
+    => This v1.1 (version 1.1) is the name of the tag which is created.
+    Than wana see list of tag used than use :
+    ✨ git tag 
+    => it will show all the tags
+
+
+   git tag <tag-name> -> Creates a tag
+   git tag <tag-name> <commit-hash> -> Creates a tag for a specific commit
+   git tag -> Lists all the tags
+   git show <tag-name> -> Shows the tag
+   git tag -d <tag-name> -> Deletes a tag
+   git tag -m "<message>" <tag-name> -> Creates an annotated tag
+
+ 
+
+   
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+⚡️ Remote repository -> It is a repository which is hosted on a remote server.

@@ -1,0 +1,25 @@
+.container{
+    background-color: white;
+    height:500px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content:center;
+} 
+.box{ 
+    height: 100px;
+    width: 100px;
+    margin: 5px;
+}
+.first{
+    background-color: orange;
+}
+.second{
+    background-color: green;
+}
+.third{
+    background-color: red;
+}
+.fourth{
+    background-color:cornflowerblue;
+}

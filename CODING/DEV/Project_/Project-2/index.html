@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>WeatherCast Multi-City Dashboard</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<nav>
+    <form id="search-form" autocomplete="off">
+        <div class="search-container">
+            <input id="city-input" type="text" placeholder="Search and add city..." autocomplete="off"/>
+            <ul id="suggestions" class="suggestions-list"></ul>
+            <button id="search-btn" type="submit">Add City</button>
+        </div>
+    </form>
+</nav>
+<main>
+    <section id="city-dashboard" class="city-dashboard"></section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

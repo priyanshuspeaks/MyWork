@@ -1,0 +1,36 @@
+*{
+    margin:0;
+    padding:0;
+}
+body{
+    /* height: 100vh;
+    width: 100vw; */
+    background-color: #0a0a0a;
+
+    display: flex;
+    justify-content: center;
+
+}
+.container{
+    width: 70%;
+    background-color: rgba(145, 136, 136, 0.196);
+    color: white;
+    padding: 20px;
+    border: 3px solid rgb(99, 94, 94);
+    border-radius: 10px;
+    margin-top: 20px;
+    overflow: hidden;
+}
+
+h1{
+    animation: move 3s linear 0s infinite normal;
+    position: relative;
+}
+@keyframes move{
+    from{
+        left: 100%;
+    }
+    to{
+        left: 0%;
+    }
+}

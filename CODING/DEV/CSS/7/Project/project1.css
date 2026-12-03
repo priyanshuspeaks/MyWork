@@ -1,0 +1,46 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.container{
+    height: 200px;
+    width: 600px;
+    background-color:rgb(130, 174, 159);
+
+    /* display: flex;
+    flex-direction:column;
+    justify-content: center;
+    align-items: center; */
+    text-align: center;
+    padding: 30px;
+    overflow:hidden
+}
+
+h1,h3,p{
+    animation-name: move;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    animation-direction: normal;
+    animation-delay: 1s;
+
+    position: relative;
+}
+@keyframes move{
+    from{
+        top: 50px;
+        left: 600px;
+    }
+    to{
+        top: 50px;
+        left: 0px;
+    }
+}

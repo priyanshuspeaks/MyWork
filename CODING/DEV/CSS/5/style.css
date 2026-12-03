@@ -1,0 +1,52 @@
+body{
+    height:100vh;
+    width:100vw;
+    background-color:black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+*{
+    margin:0px;
+    padding:0px;
+}
+
+.container{
+    height: 600px;
+    width: 900px;
+    /* border: 6px solid black;
+    box-sizing: border-box; */
+    background-color: rgb(33, 43, 159);
+    display: flex;
+}
+
+.box{
+    height: 300px;
+    width: 240px;
+    margin: 8px;
+
+}
+
+.large1{
+    background-color: rgb(205, 178, 91);
+}
+.large2{
+    /* background-color: red; */
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.small{
+    height: 145px;
+    width: 240px;
+}
+
+.part1{
+    background-color: red;
+}
+
+.part2{
+    background-color: red;
+}

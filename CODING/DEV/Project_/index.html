@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Weather Site</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <form id="search-form" autocomplete="off">
+            <div class="search-container">
+                <input id="city-input" type="text" placeholder="Search city..." />
+                <ul id="suggestions" class="suggestions-list"></ul>
+                <button id="search-btn" type="submit">Search</button>
+            </div>
+        </form>
+    </nav>
+    <main>
+        <section class="weather-app">
+            <div class="current-weather">
+                <div class="main-weather-icon" id="main-icon"></div>
+                <div class="main-temp" id="main-temp">--°</div>
+                <div class="weather-meta">
+                    <span id="city-display"></span>
+                </div>
+                <div class="weather-details">
+                    <div>High: <span id="high">--°</span></div>
+                    <div>Low: <span id="low">--°</span></div>
+                    <div>Feels High: <span id="fl-high">--°</span></div>
+                    <div>Feels Low: <span id="fl-low">--°</span></div>
+                    <div>Wind: <span id="wind">-- mph</span></div>
+                    <div>Precip: <span id="precip">-- in</span></div>
+                </div>
+            </div>
+            <div id="daily-forecast" class="daily-forecast"></div>
+            <section class="hourly-forecast">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Time</th>
+                            <th></th>
+                            <th>Temp</th>
+                            <th>Feels</th>
+                            <th>Wind</th>
+                            <th>Precip</th>
+                        </tr>
+                    </thead>
+                    <tbody id="hourly-table"></tbody>
+                </table>
+            </section>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

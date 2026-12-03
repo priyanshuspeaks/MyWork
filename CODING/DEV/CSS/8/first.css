@@ -1,0 +1,38 @@
+*{
+    margin:0;
+    padding:0;
+}
+.container{
+    height: 100vh;
+    background-color: black;
+    cursor: pointer;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    perspective: 600px;
+}
+.box1{
+    height: 200px;
+    width: 300px;
+    font-size: 50px;
+    background-color:aqua;
+    color: black;
+    transition: all 4s;
+}
+.box2{
+    height: 200px;
+    width: 300px;
+    font-size: 40px;
+    background-color:rgba(121, 204, 139, 0.693);
+    color: black;
+    transition: all 4s;
+}
+.box1:hover{
+    transform:rotateX(140deg);
+}
+.box2:hover{
+    transform:rotateY(60deg);
+}
+

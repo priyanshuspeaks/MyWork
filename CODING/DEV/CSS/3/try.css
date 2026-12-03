@@ -1,0 +1,30 @@
+#white{
+    background-color: white;
+    height: 800px;
+    width: 1300px;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+}
+#red{
+    background-color: red;
+    height: 400px;
+    width: 600px;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+}
+#blue{
+    height: 200px;
+    width: 600px;
+    background-color: blue;
+    position: relative;
+}
+#circle{
+    height: 160px;
+    width: 160px;
+    background-color: white;
+    border-radius: 50%;
+    position: absolute;
+    z-index: 10;
+}

@@ -1,0 +1,1 @@
+// To store address of any datatype we use Pointers.

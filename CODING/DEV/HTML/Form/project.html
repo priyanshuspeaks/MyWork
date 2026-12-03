@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>University Registration Form</h1>
+    <p>Please fill out the form below to register.</p>
+    <hr>
+    
+    <form>
+
+        <h2>Personal Detail</h2>
+
+        <label for="name1">First Name :</label>
+        <input type="text" name="Fname" id="name1" placeholder="e.g., Priyanshu" required >
+
+        <br><br>
+
+        <label for="name2">Last Name :</label>
+        <input type="text" name="Lname" id="name2" placeholder="e.g., kumar" required>
+
+        <br><br>
+
+        <label for="dob">Date of Birth:</label>
+        <input type="date" name="dob" id="dob" >
+
+        <br><br>
+
+        <label>Gender :</label>
+
+        <br>
+        <input type="radio" name="gender" id="M" value="Male">
+        <label for="M">Male</label>
+
+        <br>
+        <input type="radio" name="gender" id="F" value="Female">
+        <label for="F">Female</label>
+
+        <br>
+        <input type="radio" name="gender" id="O" value="Other">
+        <label for="O">Other</label>
+
+        <br><br>
+
+        <label for="file">Upload Your Photo:</label>
+        <input type="file" name="file"  id="file">
+
+        <br><br>
+        
+        <hr>
+
+        <h2>Contact Information</h2>
+
+        <label for="mail">Email Address:</label>
+        <input type="email" name="email" id="mail" placeholder="you@example.com">
+
+        <br><br>
+
+        <label for="no">Phone Number:</label>
+        <input type="number" name="number" id="no" placeholder="e.g., 7369094047">
+
+        <br><br>
+
+        <label for="ad">Mailing Address:</label>
+        <br>
+        <!-- ⭐️ -->
+        <textarea name="Mail Address" id="ad" placeholder="Street Address, City, State, ZIP code" rows="10" cols="30"></textarea>
+        <!-- we use this <textarea></textarea> we want from user to enter multiple amount of content and the box expand according as content entered -->
+
+        <br><br>
+
+        <hr>
+
+        <h2>Academic Information</h2>
+
+        <label for="course">Select Your Course:</label>
+        <br>
+        <!-- ⭐️ -->
+        <select name="course" id="course">
+            <!-- ⭐️ -->
+            <option value="" disabled selected>-- Select a course --</option>
+            <option value="CSE">CSE</option>
+            <option value="Civil">Civil Eng.</option>
+            <option value="Mechanical">Mechanical Eng.</option>
+            <option value="Electrical">Electrical Eng.</option>
+        </select>
+
+        <br><br>
+
+        <label>Extracurricular Interest:</label>
+        
+        <br>
+        <input type="checkbox" name="interest" id="sports" value="Sports" >
+        <label for="sports">Sports</label>
+        <br>
+        <input type="checkbox" name="interest" id="music" value="Music & Arts">
+        <label for="music">Music & Arts</label>
+        <br>
+        <input type="checkbox" name="interest" id="tech" value="Technology Club" >
+        <label for="tech">Technology Club</label>
+        <br>
+        <input type="checkbox" name="interest" id="vol" value="Volunteering" >
+        <label for="vol">Volunteering</label> 
+        <br><br>
+
+        <hr>
+
+        <h2>Create Your Account</h2>
+
+        <label for="pass">Create a Password</label>
+        <input type="password" name="Password" id="pass">
+
+        <br><br>
+
+        <label>Security Question:</label>
+        <select>
+            <option value="" disabled selected>What was your first pet's name?</option>
+            <option value="When is your Birthday">When is your Birthday</option>
+            <option value="When is your Birthday">When is your Birthday</option>
+            <option value="What is you favourite movie name">What is you favourite movie name</option>
+            <option value="What is your best friend name">What is your best friend name </option>
+        </select>
+
+        <br><br>
+
+        <label for="sec">Security Answer:</label>
+        <input type="text" name="Security" id="sec">
+
+        <br><br>
+
+        <input type="checkbox" name="Condition accept" id="t&c" >
+        <label for="t&c">I agree to the Terms and Conditions</label>
+
+        <br><br>
+
+        <hr>
+
+        <br>
+
+        <button type="submit">Register</button>
+        <!--⭐️ we can also do this:
+        <input type="submit" value="Register"> -->
+
+        <button type="">Clear Form</button>
+
+        
+    </form>
+
+</body>
+</html>

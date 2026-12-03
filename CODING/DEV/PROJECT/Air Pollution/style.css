@@ -1,0 +1,105 @@
+body {
+    min-height: 100vh;
+    font-family: 'Montserrat', Arial, Helvetica, sans-serif;
+    background-image: url('./pexels-pixabay-60575.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    position: relative;
+    overflow-x: hidden;
+}
+
+.overlay {
+    position: fixed;
+    top: 0; left: 0; width: 100vw; height: 100vh;
+    background: rgba(0,0,0,0.52);
+    z-index: 0;
+    pointer-events: none;
+}
+
+/* Modern glassmorphism effect */
+.content-box {
+    position: absolute;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(35, 35, 40, 0.41);
+    box-shadow: 0 8px 40px 7px rgba(0,0,0,0.32), 0 1.5px 34px 0 rgba(255,186,73,0.14);
+    border-radius: 22px;
+    padding: 38px 32px;
+    max-width: 530px;
+    width: 91vw;
+    text-align: center;
+    z-index: 1;
+    border: 1.8px solid rgba(255, 186, 73, 0.45); /* Subtle colored border */
+    backdrop-filter: blur(12px) saturate(170%);
+    transition: box-shadow 0.28s;
+}
+
+/* Optional hover glow */
+.content-box:hover {
+    box-shadow: 0 12px 48px 16px rgba(255,186,73,0.08), 0 10px 60px 22px rgba(0,0,0,0.36);
+}
+
+/* Headings & text remain as previous for color/size, just modernize font-weight and spacing if needed */
+h1 {
+    color: #fff;
+    font-size: 2.1rem;
+    font-weight: 800;
+    margin-bottom: 19px;
+    text-shadow: 2px 4px 14px rgba(30,20,30,0.66);
+    letter-spacing: 0.8px;
+}
+
+h2 {
+    color: #ffe295;
+    font-size: 1.24rem;
+    font-style: italic;
+    margin-bottom: 12px;
+    font-weight: 600;
+    text-shadow: 1.6px 1.7px 12px rgba(0,0,0,0.8);
+    letter-spacing: 0.25px;
+}
+
+h3 {
+    color: #ffb347;
+    font-size: 1.08rem;
+    margin-bottom: 25px;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    text-shadow: 1px 1.5px 9px rgba(0,0,0,0.5);
+}
+
+.video-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.video-container iframe {
+    width: 90vw;
+    max-width: 430px;
+    height: 246px;
+    border-radius: 14px;
+    box-shadow: 0 2px 20px 2px rgba(0,0,0,0.39);
+    border: none;
+    background: rgba(18,18,18, 0.13);
+}
+
+/* Responsive for mobile */
+@media (max-width: 560px) {
+    .content-box {
+        padding: 16px 4vw;
+        max-width: 98vw;
+        border-radius: 14px;
+    }
+    h1 { font-size: 1.09rem; }
+    h2 { font-size: 0.93rem; }
+    .video-container iframe {
+        max-width: 97vw;
+        height: 44vw;
+        min-height: 145px;
+        border-radius: 7.5px;
+    }
+}

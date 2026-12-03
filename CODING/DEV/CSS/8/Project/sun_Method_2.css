@@ -1,0 +1,44 @@
+*{
+    padding:0;
+    margin:0;
+}
+.container{
+    height: 100vh;
+    background-color:black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.box{
+    height: 650px;
+    width: 650px;
+    font-size: 60px;
+    color: white;
+    background-color: white;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    animation-name: move;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+.sun{
+    height: 100px;
+    width: 100px;
+    background-color: red;
+    border-radius: 50%;
+    transform: translateX(150px);
+}
+@keyframes move{
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+}
+

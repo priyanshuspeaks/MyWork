@@ -1,0 +1,132 @@
+/* --- Professional Stock Terminal Theme --- */
+:root {
+    /* The TradingView / Binance Dark Palette */
+    --bg-global: #131722;       /* Deep Slate */
+    --bg-card: #1e222d;         /* Slightly lighter for cards */
+    --border-color: #2a2e39;    /* Subtle dividers */
+    
+    --text-primary: #d1d4dc;    /* Readable off-white */
+    --text-secondary: #787b86;  /* Muted grey for labels */
+    
+    --trade-green: #089981;     /* Standard market green */
+    --trade-red: #f23645;       /* Standard market red */
+    --trade-gold: #f0b90b;      /* Crypto/Metal gold */
+}
+
+body {
+    background-color: var(--bg-global);
+    font-family: -apple-system, BlinkMacSystemFont, "Trebuchet MS", Roboto, Ubuntu, sans-serif;
+    color: var(--text-primary);
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+}
+
+.dashboard {
+    width: 100%;
+    max-width: 900px;
+}
+
+/* --- Header Area --- */
+header {
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid var(--border-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+h1 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin: 0;
+    color: var(--text-primary);
+}
+
+.subtitle {
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+    margin-top: 5px;
+}
+
+/* --- The Grid --- */
+.ticker-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 12px; /* Tighter gap for a dense data look */
+}
+
+/* --- Pro Card Design --- */
+.card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 4px; /* Sharp corners = Professional */
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 140px;
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.symbol {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    letter-spacing: 0.5px;
+}
+
+/* The small trend icon (chart line) */
+.trend-icon {
+    font-size: 1rem;
+    filter: grayscale(100%); /* Make emojis look neutral/grey */
+    opacity: 0.5;
+}
+
+.price {
+    font-family: 'JetBrains Mono', 'Consolas', monospace; /* Monospace for numbers */
+    font-size: 1.8rem;
+    font-weight: 500;
+    color: var(--text-primary);
+    margin-top: auto; /* Pushes price to the bottom */
+    margin-bottom: 5px;
+}
+
+/* --- The Percentage Badge --- */
+.pill {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.85rem;
+    font-weight: 400;
+    display: inline-block;
+}
+
+.positive {
+    color: var(--trade-green);
+}
+
+.negative {
+    color: var(--trade-red);
+}
+
+.neutral {
+    color: var(--trade-gold);
+}
+
+/* Optional: Add a subtle left border to indicate status colorfully */
+.card.up {
+    border-left: 4px solid var(--trade-green);
+}
+
+.card.down {
+    border-left: 4px solid var(--trade-red);
+}
+
+.card.gold {
+    border-left: 4px solid var(--trade-gold);
+}

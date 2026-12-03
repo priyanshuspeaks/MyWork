@@ -1,0 +1,52 @@
+body{
+    height: 100vh;
+    width: 100vw;
+    background-color: black;
+}
+.container{
+    height: 250px;
+    width: 250px;
+    background-color:red;
+
+    position:absolute;
+    animation-name: move;
+    animation-duration: 5s;
+    animation-delay: 2s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    animation-timing-function: ease-in-out;
+    animation-fill-mode: both;
+
+}
+
+@keyframes move{
+    0%{
+        top: 10px;
+        left: 10px;
+        background-color: yellow;
+    }
+    25%{
+        top: 10px;
+        left: 600px;
+        background-color: blue;
+    }
+    50%{
+        top: 500px;
+        left: 600px;
+        background-color:chartreuse;
+    }
+    75%{
+        top: 500px;
+        left: 10px;
+        background-color: red;
+    }
+    100%{
+        top: 10px;
+        left: 10px;
+        background-color: pink;
+    }
+}
+
+.container:hover{
+    animation-play-state: paused;
+}
